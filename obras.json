@@ -1,0 +1,99 @@
+{
+  "obras": [
+    {
+      "id": "01",
+      "title": "Holding Stars",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/01_1.jpg",
+        "assets/01_2.jpg",
+        "assets/01_3.jpg"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "GEMÍNIDAS",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/02_1.jpg",
+        "assets/02_2.jpg"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "ECLIPSE",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/03_1.jpg",
+        "assets/03_2.jpg"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "LAGARTERA",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/04_1.jpg"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "DISTURBANCE IN SPACE",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/05_1.jpg",
+        "assets/05_2.jpg",
+        "assets/05_3.jpg"
+      ]
+    },
+    {
+      "id": "06",
+      "title": "STARBITE",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/06_1.jpg"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "THE LOST STAR",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/07_1.jpg"
+      ]
+    },
+    {
+      "id": "08",
+      "title": "XXXXXXX",
+      "material": "HIERRO",
+      "dimensions": "00 M × 00 M",
+      "description": "Explorar las posibilidades expresivas del metal a través de la reinvención del oficio de la forja y la creación de piezas únicas.",
+      "price": "Consultar",
+      "images": [
+        "assets/08_1.jpg",
+        "assets/08_2.jpg"
+      ]
+    }
+  ]
+}
